@@ -38,7 +38,7 @@
   - **Chapter & book word counts** (defaults: 2,000 / 100,000 words, with local defaults and per-project overrides)
   - **Update plans, foreshadowing payoff, and revision progress**
 - **Find & replace**: Plain-text and regex search with match-case, whole-word, full/half-width matching, and ignore-punctuation / ignore-whitespace options, unified inside the Ribbon Search tab with live result updates.
-- **Inline mentions, annotations & phrase library**: Link text to characters, locations, events, foreshadowing, or plans via UUID-backed mentions (surviving renames), add author notes and highlights, and insert reusable phrases via `;;` or Poppin IntelliSense.
+- **Inline mentions, annotations & phrase library**: Link text to characters, locations, events, foreshadowing, or plans via UUID-backed mentions (surviving renames), add author notes and highlights, and insert reusable phrases via `;;` or "PoppinSense".
 - **Local storage, backups & export**: Works are saved locally as `.mnproj` files, with separate **autosave** and capacity-managed **auto-backup** directories. Export selected scopes as reader drafts (`.txt` / `.md`), setting sheets (`.md`), or partial project XML (`.xml`) as a single file or split ZIP. (DOCX/PDF options are reserved and currently disabled.)
 
 ### Story Planning & Worldbuilding
